@@ -1,0 +1,121 @@
+body, html {
+  overflow-x: hidden;
+}
+
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+/* SERVISEC ANIMATION */
+.card-hidden {
+  opacity: 0;
+  transform: translateY(50px);
+}
+
+.card-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* ====================SERVISEC ANIMATION==========================*/
+/* TEXT ANIMATION*/
+.text-hidden {
+  opacity: 0;
+  transform: translateX(-50%);
+}
+.text-in {
+  opacity: 1;
+  transform: translateX(0);
+
+}
+/*============= TEXT ANIMATION==============*/
+/* NUMBERS ANIMATION */
+.numbers-hidden {
+  opacity: 0;
+  transform: translateY(100px);
+}
+.numbers-in {
+  opacity: 1;
+  transform: translateY(0);
+
+}
+
+/* ==============NUMBERS ANIMATION================= */
+.img-hidden {
+  opacity: 0;
+  transform: translateX(100px);
+}
+.img-in {
+  opacity: 1;
+  transform: translateX(0);
+
+}
+/* IMG ANIMATION */
+
+/* ===============IMG ANIMATION============== */
+
+.info-and-picture {
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 25px;
+  width: 100%;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)) !important;
+}
+.card:hover {
+  transform: translateY(-10px);
+  background: #5CC8FF;
+}
+/* QUICK LINKS HOVER */
+.quick-button:hover {
+  color: #5CC8FF;
+  transform: scale(1.5);
+ 
+}
+/* ====================QUICK LINKS HOVER============ */
+
+/* FOOTER MEDIA QUERES*/
+
+@media (max-width:700px) {
+  .footer {
+    flex-direction: column;
+    height: 700px !important;
+    gap: 20px;
+  }
+}
+
+/* ==============FOOTER MEDIA QUERES========*/
